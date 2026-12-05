@@ -1,0 +1,14 @@
+# Python & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Uncompressed corpus & generated training binaries (rebuilt from data/data.*.zip)
+data/sources/
+artifacts/pretrain/
+
+# Local training runs (committed checkpoints live in checkpoints/)
+runs/
+*.log
+.DS_Store

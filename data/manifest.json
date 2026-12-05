@@ -1,0 +1,99 @@
+{
+  "sources": [
+    {
+      "file": "01_man_pages.txt",
+      "bytes": 106755686,
+      "sha256": "0ee0998582383f5d019cdcd0059da6808f75c4d921df7d453af000cbc6f6d1e8"
+    },
+    {
+      "file": "02_gnu_info.txt",
+      "bytes": 25555267,
+      "sha256": "cdf53ad3466cac69935b1bf784d92e2fe157fb1951d1cb97f18219875f559096"
+    },
+    {
+      "file": "03_usr_share_doc.txt",
+      "bytes": 20872678,
+      "sha256": "f327784ce4cdefc697616de8ce63f04489883f9c1df971759d58d026aceba5db"
+    },
+    {
+      "file": "04_linux_kernel_docs.txt",
+      "bytes": 29341236,
+      "sha256": "7c8edc072b6edcb758d2588a11ebaa9c5c82cf24a98087c8bd9ce6510777baae"
+    },
+    {
+      "file": "05_tldr_pages.txt",
+      "bytes": 4104437,
+      "sha256": "50647d5641b41b52467e57d823bf59e38a3725a59666e0488240aeef022213f7"
+    },
+    {
+      "file": "06_arch_wiki.txt",
+      "bytes": 44887256,
+      "sha256": "b7578f7d4dfa9c0334c7d8b42199ed0ed6e29574f732500f928ff63d99712d2e"
+    },
+    {
+      "file": "07_ubuntu_server_docs.txt",
+      "bytes": 2287278,
+      "sha256": "fbe7e0160e976b7ee87e286e23a763abb51b8d0db3afceba0c518f1081c8fd32"
+    },
+    {
+      "file": "08_systemd_git_neovim_docs.txt",
+      "bytes": 10120186,
+      "sha256": "575efdd841fe29c383d1b269d38fab83a0c7f397d78b644da3c4dce824b41983"
+    },
+    {
+      "file": "09_docker_k8s_ansible_docs.txt",
+      "bytes": 27129231,
+      "sha256": "fb778906db5046b17c5965f71e41a2d1b043b70afcb7db4395d118e0e8c5214d"
+    },
+    {
+      "file": "10_linux_infra_networking_docs.txt",
+      "bytes": 21379239,
+      "sha256": "2498f7fd830a82ab6e0e8500803aba70b7d4f6a5e1ae1b0cb32a60a1e071b5c0"
+    },
+    {
+      "file": "11_unix_stackexchange.txt",
+      "bytes": 300544355,
+      "sha256": "f65cac8ecfcd70cfb0c3844b7a0e09dd54f4a20f517577982186f56dd22e5d2d"
+    },
+    {
+      "file": "12_askubuntu.txt",
+      "bytes": 357939317,
+      "sha256": "5006a7268eaec708e9bb5fa17fb5928010f79bb28a3fc681a88c7e426cc61eca"
+    },
+    {
+      "file": "13_serverfault.txt",
+      "bytes": 267720545,
+      "sha256": "e5038475c03adebd7ea1ada4fc1d9991ed6df347d85b9274e96d115ad4c83e8f"
+    },
+    {
+      "file": "14_linux_books_and_guides.txt",
+      "bytes": 14976180,
+      "sha256": "67b6ded92a873450010129bb3138f681a99a183f2af780718a5b472dd0197838"
+    },
+    {
+      "file": "15_superuser_linux.txt",
+      "bytes": 108768089,
+      "sha256": "b2805d2c1f6a9a03bf492de2c713f473bcbddf6c5c79198ea6d8684fc7bc12a8"
+    },
+    {
+      "file": "16_shell_scripts_and_configs.txt",
+      "bytes": 3436755,
+      "sha256": "50b9edc774516ee4780c134cf1702e47132b3047db95db195d12040172cd9b17"
+    },
+    {
+      "file": "17_local_linux_books.txt",
+      "bytes": 27589449,
+      "sha256": "060f0adf69ee40dbce69472c100530a1c93f17a67306498e938978ced46fe136"
+    },
+    {
+      "file": "18_cli_cheatsheets.txt",
+      "bytes": 778269,
+      "sha256": "f56bea77fdad41a94b7cdb5659d6a84ecda86e0be91ce25038204487f43c7377"
+    }
+  ],
+  "combined": {
+    "file": "linux_corpus.txt",
+    "bytes": 1374185453,
+    "sha256": "ec1bf6252badcdf03897bf8a160b687a59dd7e9f9208bb0d7cdfcf73eb7fa62c"
+  }
+}
